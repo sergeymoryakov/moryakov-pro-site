@@ -1,0 +1,71 @@
+:root {
+    --aviation-blue: #0b1a2d;
+    --warning-orange: #ff9f1c;
+    --cloud-white: #f8f9fa;
+    --soft-gray: #cbd5e0;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Inter", -apple-system, sans-serif;
+    background-color: var(--aviation-blue);
+    color: var(--cloud-white);
+}
+
+.container {
+    max-width: 800px;
+    padding: 2rem;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 3rem;
+}
+
+.logo span {
+    color: var(--warning-orange);
+}
+
+/* Scales from phone (2rem) to desktop (3rem) */
+h1 {
+    font-size: clamp(2rem, 7vw, 3rem);
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+}
+
+p {
+    font-size: 1.2rem;
+    color: var(--soft-gray);
+    margin-bottom: 2.5rem;
+}
+
+.contact {
+    display: inline-block;
+    padding: 0.75rem 1.25rem;
+    border: 1px solid var(--warning-orange);
+    border-radius: 4px;
+    color: var(--warning-orange);
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+
+.contact:hover,
+.contact:focus-visible {
+    background: var(--warning-orange);
+    color: var(--aviation-blue);
+}
+
+footer {
+    margin-top: 4rem;
+}
+
+footer p {
+    font-size: 0.9rem;
+}
